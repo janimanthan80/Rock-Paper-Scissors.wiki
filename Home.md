@@ -1,0 +1,2 @@
+Welcome to the Rock-Paper-Scissors wiki!
+Everyone knows that rock-paper and scissors is a small game and here I've created small piece of code of this game when you run this programme you will play with CPU and you will choose an one option from three option (Rock-Paper-Scissors ) and when entered that option you will get answer that did you win or not? , Moreover if you win or lose you will also get a chance to play more or not. 
